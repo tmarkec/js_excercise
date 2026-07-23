@@ -54,6 +54,39 @@ Once all bugs have been fixed:
 
 ## 🚀 Getting Started
 
+## 🚀 Getting Started
+
+Choose **one** of the following options to get your own copy of the project.
+
+---
+
+# Option 1: Fork the Repository (Recommended)
+
+A fork creates a copy of this repository under your own GitHub account.
+
+### Steps:
+
+1. Click the **Fork** button in the top-right corner of this GitHub repository.
+
+2. Choose your GitHub account as the owner.
+
+3. Wait for GitHub to create your copy.
+
+4. Open your forked repository.
+
+5. Click the green **Code** button.
+
+6. Select **Codespaces**.
+
+7. Click **Create codespace on main**.
+
+8. Wait for GitHub Codespaces to open.
+
+9. Start working on your own version of the project.
+
+---
+
+
 1. Open the project in **GitHub Codespaces** or **VS Code**.
 2. Launch the application using **Live Server**.
 3. Open your browser's **Developer Tools** (`F12`).
