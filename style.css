@@ -1,0 +1,17 @@
+body{
+    background: linear-gradient(135deg,#4facfe,#00f2fe);
+}
+
+.counter-card{
+    width:420px;
+    border:none;
+    border-radius:20px;
+}
+
+#counter{
+    color:#0d6efd;
+}
+
+button{
+    width:100px;
+}

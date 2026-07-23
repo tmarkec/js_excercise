@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Counter App</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container d-flex justify-content-center align-items-center vh-100">
+
+    <div class="card shadow-lg counter-card">
+
+        <div class="card-body text-center">
+
+            <h2 class="mb-4">
+                Counter
+            </h2>
+
+            <h1 id="counter" class="display-2 fw-bold">
+                0
+            </h1>
+
+            <div class="d-flex justify-content-center gap-3 mt-4">
+
+                <button
+                    id="decreaseBtn"
+                    class="btn btn-danger btn-lg">
+                    -
+                </button>
+
+                <button
+                    id="resetBtn"
+                    class="btn btn-secondary btn-lg">
+                    Reset
+                </button>
+
+                <button
+                    id="increaseBtn"
+                    class="btn btn-success btn-lg">
+                    +
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
